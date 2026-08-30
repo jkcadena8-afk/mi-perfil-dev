@@ -2,10 +2,9 @@
 
 Expo / React Native app (blank TypeScript template). Spanish-language UI and README; inline code/comments are English by default — keep new UI text in Spanish.
 
-## Layout gotcha
+## Layout
 
-- All project files live in `mi-perfil-dev/` (this dir). The parent (`Movil/`) only holds `.git` and has no commits. Run every `npm`/`expo` command with `workdir = mi-perfil-dev`.
-- Entry point: `index.ts` → `registerRootComponent(App)` → `App.tsx`. There is no `components/` dir; keep the single-file structure.
+- This repo root IS the project root. Entry point: `index.ts` → `registerRootComponent(App)` → `App.tsx`. There is no `components/` dir; keep the single-file structure.
 
 ## Versions and toolchain
 
@@ -16,7 +15,7 @@ Expo / React Native app (blank TypeScript template). Spanish-language UI and REA
 ## Commands
 
 - `npm install` then `npx expo start` (or `--android` / `--ios` / `--web`) to run in Expo Go.
-- No test or lint scripts exist. The only verification is `npx tsc --noEmit` (run from `mi-perfil-dev`). No CI configured.
+- No test or lint scripts exist. The only verification is `npx tsc --noEmit` (run from repo root). No CI configured.
 
 ## App specifics
 
